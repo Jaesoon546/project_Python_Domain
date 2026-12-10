@@ -1,0 +1,13 @@
+# 로컬 재현용 conda 환경 (코랩은 requirements.txt 사용)
+# conda env create -f environment.yml && conda activate heart-3-1
+name: heart-3-1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - python-duckdb>=1.0
+  - pytest>=8.0

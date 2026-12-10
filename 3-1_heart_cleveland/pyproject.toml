@@ -1,0 +1,11 @@
+[project]
+name = "heart-cleveland"
+version = "1.0.0"
+description = "UCI Heart Disease (Cleveland) 도메인 이해 · 포맷/단위 검증 (3-1차 프로젝트)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::UserWarning"]

@@ -1,0 +1,8 @@
+# Google Colab(2026-12 기준 Python 3.12, numpy 2.0, pandas 2.2)에 이미 있는 버전과 호환되는 범위
+# 설치: pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+duckdb>=1.0
+pytest>=8.0
